@@ -1,0 +1,139 @@
+[
+  {
+    "user_id": "guest",
+    "name": "You (Live Explorer)",
+    "avatar_color": "#e50914",
+    "bio": "Interactive profile — rate movies or save to your watchlist to steer live hybrid recommendations.",
+    "preferred_languages": [
+      "Kannada",
+      "Hindi",
+      "Telugu",
+      "Tamil",
+      "English"
+    ],
+    "preferred_genres": [
+      "Action",
+      "Thriller",
+      "Sci-Fi"
+    ],
+    "watchlist": [
+      "KN001",
+      "TE001",
+      "EN001"
+    ],
+    "_id": "a42be335d5b9"
+  },
+  {
+    "user_id": "user_arjun",
+    "name": "Arjun (Pan-India Action Fan)",
+    "avatar_color": "#ff6f00",
+    "bio": "Loves high-octane mass action epics across Telugu, Kannada, Tamil, and Hindi.",
+    "preferred_languages": [
+      "Telugu",
+      "Kannada",
+      "Tamil",
+      "Hindi"
+    ],
+    "preferred_genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watchlist": [
+      "TE003",
+      "KN003",
+      "TA001"
+    ],
+    "_id": "c5f60f15ee02"
+  },
+  {
+    "user_id": "user_meera",
+    "name": "Meera (Sci-Fi & Mind-Bender)",
+    "avatar_color": "#0288d1",
+    "bio": "Drawn to Nolan, Villeneuve, multiverse sci-fi, and psychological thrillers.",
+    "preferred_languages": [
+      "English",
+      "Kannada",
+      "Telugu",
+      "Tamil"
+    ],
+    "preferred_genres": [
+      "Sci-Fi",
+      "Mystery",
+      "Thriller"
+    ],
+    "watchlist": [
+      "EN004",
+      "EN001",
+      "KN009"
+    ],
+    "_id": "84c3ecb3f692"
+  },
+  {
+    "user_id": "user_kavya",
+    "name": "Kavya (Heart & Storytelling)",
+    "avatar_color": "#2e7d32",
+    "bio": "Prefers emotional dramas, poetic romances, comedies, and inspiring true stories.",
+    "preferred_languages": [
+      "Kannada",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "preferred_genres": [
+      "Drama",
+      "Romance",
+      "Comedy",
+      "Biography"
+    ],
+    "watchlist": [
+      "KN005",
+      "HI005",
+      "TA013"
+    ],
+    "_id": "521caccbf470"
+  },
+  {
+    "user_id": "user_rohan",
+    "name": "Rohan (Crime & Neo-Noir Buff)",
+    "avatar_color": "#6a1b9a",
+    "bio": "Binge-watches nonlinear crime mysteries, gritty thrillers, and dark comedies.",
+    "preferred_languages": [
+      "Tamil",
+      "Hindi",
+      "Kannada",
+      "English"
+    ],
+    "preferred_genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "watchlist": [
+      "TA005",
+      "HI011",
+      "EN012"
+    ],
+    "_id": "c308909f5e8b"
+  },
+  {
+    "user_id": "user_chandan_n",
+    "name": "Chandan N",
+    "avatar_color": "#e50914",
+    "bio": "Custom viewer profile",
+    "preferred_languages": [
+      "Kannada",
+      "Hindi",
+      "Telugu",
+      "English"
+    ],
+    "preferred_genres": [
+      "Action",
+      "Thriller",
+      "Sci-Fi",
+      "Comedy"
+    ],
+    "watchlist": [],
+    "_id": "852307e29c9a"
+  }
+]

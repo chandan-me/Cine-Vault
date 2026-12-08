@@ -1,0 +1,387 @@
+[
+  {
+    "user_id": "guest",
+    "movie_id": "KN001",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "e53adccde7ca"
+  },
+  {
+    "user_id": "guest",
+    "movie_id": "TE002",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "ab0a3b2d23af"
+  },
+  {
+    "user_id": "guest",
+    "movie_id": "TA001",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "0f63be6c9dea"
+  },
+  {
+    "user_id": "guest",
+    "movie_id": "EN001",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "bbcec5e43638"
+  },
+  {
+    "user_id": "guest",
+    "movie_id": "HI005",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "aeab31924a10"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "KN001",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "af4545efefc4"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "KN002",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "ce6e2f6667f1"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "KN003",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "3b037758bcc0"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "KN013",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "8c4e7527e745"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "TE001",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "e20cfca577a1"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "TE002",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "cbb823a0c92c"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "TE003",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "c07b33adec6c"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "TE006",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "a19dd0543720"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "TA001",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "f82a035f96a9"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "TA002",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "c58896a93347"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "TA003",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "775a84f9e661"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "HI002",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "becd1ff3103e"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "HI007",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "95383a90bdef"
+  },
+  {
+    "user_id": "user_arjun",
+    "movie_id": "EN011",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "3331281f5617"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "EN001",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "4a46a4ae4048"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "EN002",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "723e5ad0e787"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "EN004",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "2fb2b4f800e2"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "EN005",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "d8c71ffb94cc"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "EN007",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "aa321d88af0b"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "EN009",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "3d2adb27cfbc"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "KN009",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "ffa0ea5c6fdb"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "TE001",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "d93a45cd280f"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "HI008",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "e8b98cb28739"
+  },
+  {
+    "user_id": "user_meera",
+    "movie_id": "TA005",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "52007100d570"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "KN004",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "6edd399ba63f"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "KN005",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "acced03d5d45"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "KN006",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "47f5c916cc13"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "KN010",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "5f7b5247de80"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "HI005",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "7c5f7d132259"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "HI006",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "b7a63522e412"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "HI009",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "2def14310834"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "HI012",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "4a1e025f68c6"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "TE009",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "17c5a9de21f0"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "TE011",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "74d3f2069643"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "TA004",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "b9a65e3e8940"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "TA009",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "675823d21fd7"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "TA013",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "31792c93f9e3"
+  },
+  {
+    "user_id": "user_kavya",
+    "movie_id": "EN010",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "e286050550e5"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "KN007",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "172121a20d3a"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "KN008",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "c6ca39ae0dd2"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "HI011",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "b52df811ab98"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "HI008",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "a79a2176f316"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "TE013",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "1a37f19537f3"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "TA005",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "1f322aab9355"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "TA006",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "97f4fc2c3f71"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "TA008",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "9ba296291495"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "TA011",
+    "rating": 4.5,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "23cb2752554f"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "EN006",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "00a7bddde9e6"
+  },
+  {
+    "user_id": "user_rohan",
+    "movie_id": "EN012",
+    "rating": 5.0,
+    "updated_at": "2026-12-08T05:14:39.008146+00:00",
+    "_id": "1bdc8d2b25ad"
+  },
+  {
+    "user_id": "guest",
+    "movie_id": "HI002",
+    "_id": "6d52bb55f65e",
+    "rating": 4.0,
+    "updated_at": "2026-12-08T05:22:15.383781+00:00"
+  }
+]
